@@ -1,0 +1,8 @@
+.progress-host {
+  display: block;
+  inline-size: 100%;
+}
+
+.progress-host progress {
+  inline-size: 100%;
+}

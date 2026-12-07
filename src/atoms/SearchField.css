@@ -1,0 +1,8 @@
+.search-host {
+  display: block;
+  min-inline-size: 12rem;
+}
+
+.search-field {
+  background: color-mix(in oklch, var(--color-base-100) 80%, transparent);
+}

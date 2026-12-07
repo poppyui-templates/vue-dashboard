@@ -1,0 +1,79 @@
+.stat-card {
+  position: relative;
+  overflow: visible;
+  min-inline-size: 0;
+  padding-block-start: 0.35rem;
+}
+
+.stat-card__icon {
+  position: absolute;
+  inset-block-start: -1rem;
+  inset-inline-start: var(--space-4);
+  display: grid;
+  place-items: center;
+  inline-size: 3.5rem;
+  block-size: 3.5rem;
+  border-radius: var(--radius-md);
+  color: white;
+  box-shadow: var(--shadow-md);
+  background: linear-gradient(195deg, oklch(35% 0.02 260), oklch(18% 0.02 260));
+}
+
+.stat-card__icon .icon {
+  --icon-size: 1.75rem;
+}
+
+.stat-card[data-tone='primary'] .stat-card__icon {
+  background: linear-gradient(
+    195deg,
+    color-mix(in oklch, var(--color-primary) 85%, white),
+    var(--color-primary)
+  );
+}
+
+.stat-card[data-tone='success'] .stat-card__icon {
+  background: linear-gradient(
+    195deg,
+    color-mix(in oklch, var(--color-success) 80%, white),
+    var(--color-success)
+  );
+}
+
+.stat-card[data-tone='danger'] .stat-card__icon {
+  background: linear-gradient(
+    195deg,
+    color-mix(in oklch, var(--color-danger) 80%, white),
+    var(--color-danger)
+  );
+}
+
+.stat-card[data-tone='info'] .stat-card__icon {
+  background: linear-gradient(
+    195deg,
+    color-mix(in oklch, var(--color-info) 80%, white),
+    var(--color-info)
+  );
+}
+
+.stat-card__body {
+  align-items: flex-end;
+  text-align: end;
+  padding-block-start: var(--space-6);
+  gap: 0.15rem;
+}
+
+.stat-card .stat-title {
+  text-transform: capitalize;
+}
+
+.stat-card .stat-value {
+  font-size: 1.5rem;
+}
+
+.stat-desc--up {
+  color: var(--color-success);
+}
+
+.stat-desc--down {
+  color: var(--color-danger);
+}
